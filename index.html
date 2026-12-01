@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- الصفحة الرئيسية لعنوان t0imi.github.io
+     وظيفتها: تعرّف جوجل إن اسم الموقع «وش الكلمة؟» (بدل GitHub Pages)، وتودّي الزائر للعبة.
+     اللعبة نفسها في مستودع wesh على: https://t0imi.github.io/wesh/ -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>وش الكلمة؟ | Word Battle</title>
+  <meta name="description" content="وش الكلمة؟ لعبة شرح الكلمات ووصف الكلمات وتخمينها، جماعية ومجانية للشلة والعائلة: الشارح يشرح كلمة سرية بالإشارة بدون ما يتكلم، وفريقه يخمّن قبل لا يخلص الوقت. بدون تحميل." />
+  <meta name="theme-color" content="#0b0c12" />
+  <link rel="icon" href="/wesh/icon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="وش الكلمة؟" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:url" content="https://t0imi.github.io/" />
+  <meta property="og:title" content="وش الكلمة؟ | Word Battle" />
+  <meta property="og:description" content="سهّل الكلمة لفريقك… وتفنّن بالشرح بدون صوت. لعبة مجانية للشلة." />
+  <meta property="og:image" content="https://t0imi.github.io/wesh/og-image.png?v=2" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://t0imi.github.io/wesh/og-image.png?v=2" />
+
+  <!-- اسم الموقع اللي يعرضه جوجل فوق النتيجة -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "وش الكلمة؟",
+    "alternateName": ["وش الكلمة", "Wesh Al Kalima", "Word Battle"],
+    "url": "https://t0imi.github.io/",
+    "inLanguage": "ar"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Lalezar&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0c12; --surface: #151823; --line: rgba(255,255,255,.08);
+      --text: #eef0f7; --muted: #8f95ab; --violet: #8f7bff; --violet-deep: #6a55f0; --mint: #3fe0b5;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background:
+        radial-gradient(60% 50% at 85% 0%, rgba(143,123,255,.22), transparent 70%),
+        radial-gradient(50% 40% at 0% 100%, rgba(63,224,181,.12), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      display: grid; place-items: center; padding: 24px 16px; text-align: center;
+    }
+    main { max-width: 440px; width: 100%; display: grid; gap: 20px; justify-items: center; }
+    .card {
+      width: 120px; height: 150px; border-radius: 22px; display: grid; place-items: center;
+      background: linear-gradient(160deg, #1d2030, #12141d); border: 1px solid rgba(143,123,255,.35);
+      box-shadow: 0 20px 60px rgba(106,85,240,.25); transform: rotate(-6deg);
+      font: 72px/1 "Lalezar", sans-serif; color: var(--mint);
+    }
+    h1 { margin: 8px 0 0; font: 56px/1.1 "Lalezar", sans-serif; letter-spacing: 0; }
+    h1 span { color: var(--violet); }
+    p { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.8; }
+    .play {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      width: 100%; min-height: 58px; border-radius: 18px; text-decoration: none;
+      background: linear-gradient(135deg, var(--violet), var(--violet-deep)); color: #fff;
+      font-size: 20px; font-weight: 600; box-shadow: 0 12px 30px rgba(106,85,240,.35);
+      transition: transform .15s ease;
+    }
+    .play:hover { transform: translateY(-2px); }
+    .play:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+    .tags span { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { .play { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card" aria-hidden="true">؟</div>
+    <h1>وش <span>الكلمة؟</span></h1>
+    <p>سهّل الكلمة لفريقك… وتفنّن بالشرح بدون صوت</p>
+    <a class="play" href="/wesh/">يلا نلعب</a>
+    <div class="tags"><span>لعبة جماعية للشلة</span><span>مجانية بدون تحميل</span></div>
+  </main>
+</body>
+</html>
